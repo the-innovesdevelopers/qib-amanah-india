@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap');
+
+:root {
+  /* QIB Signature Corporate Blue & Gold Theme */
+  --qib-blue-dark: #00355F;
+  --qib-blue: #005B9A;
+  --qib-blue-mid: #0073BD;
+  --qib-blue-light: #E6F2FA;
+  --qib-blue-soft: #F0F7FC;
+  --qib-gold: #C69C2C;
+  --qib-gold-light: #DFB94E;
+  --qib-gold-pale: #FDF8E8;
+  --primary: #00355F;
+  --primary-light: #005B9A;
+  --accent: #C69C2C;
+  --accent-light: #DFB94E;
+  --success: #0D9468;
+  --success-bg: #ECFDF5;
+  --bg-main: #F4F7FA;
+  --bg-surface: #FFFFFF;
+  --text-primary: #0F2438;
+  --text-secondary: #4E6174;
+  --text-muted: #7C8D9E;
+  --border: #DCE5EE;
+  --shadow-sm: 0 2px 6px rgba(0, 53, 95, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 53, 95, 0.08);
+  --shadow-lg: 0 18px 42px rgba(0, 53, 95, 0.14);
+  --radius: 12px;
+  --radius-lg: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Multilingual Font & Script Rules */
+[lang="ta"] body, [lang="ta"] { font-family: 'Noto Sans Tamil', 'Plus Jakarta Sans', sans-serif; }
+[lang="hi"] body, [lang="hi"] { font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif; }
+[lang="ml"] body, [lang="ml"] { font-family: 'Noto Sans Malayalam', 'Plus Jakarta Sans', sans-serif; }
+[lang="te"] body, [lang="te"] { font-family: 'Noto Sans Telugu', 'Plus Jakarta Sans', sans-serif; }
+[lang="kn"] body, [lang="kn"] { font-family: 'Noto Sans Kannada', 'Plus Jakarta Sans', sans-serif; }
+[lang="ur"] body, [lang="ur"] {
+  font-family: 'Noto Sans Arabic', 'Noto Nastaliq Urdu', 'Plus Jakarta Sans', sans-serif;
+  direction: rtl;
+  line-height: 1.85;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--qib-blue-dark);
+  letter-spacing: -0.015em;
+}
+
+[lang="ur"] h1, [lang="ur"] h2, [lang="ur"] h3 {
+  letter-spacing: 0;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-padding {
+  padding: 4.5rem 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 3rem 1rem;
+  }
+}
+
+/* QIB Surface & Card Styles */
+.qib-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.qib-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(0, 91, 154, 0.3);
+}
+
+.glass-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+/* QIB Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--qib-blue) 0%, var(--qib-blue-dark) 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--qib-blue-mid) 0%, var(--qib-blue) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 91, 154, 0.25);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--qib-gold-light) 0%, var(--qib-gold) 100%);
+  color: var(--qib-blue-dark);
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(198, 156, 44, 0.3);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--qib-blue);
+  font-weight: 600;
+  padding: 0.72rem 1.4rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--qib-blue);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.btn-outline:hover {
+  background: var(--qib-blue-soft);
+}
+
+.badge-zero {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid rgba(13, 148, 104, 0.22);
+}
+
+.badge-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--qib-gold-pale);
+  color: #8A6914;
+  border: 1px solid rgba(198, 156, 44, 0.3);
+}
+
+.qib-hero-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(125deg, #002847 0%, #004A80 55%, #0066AA 100%);
+  background-size: 28px 28px, 100% 100%;
+}
+
+.pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23005b9a' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6zM36 4V0h-2v4h-4v2h4v4h2V6h4V4h-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Input Base */
+.qib-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  background: #FFFFFF;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.qib-input:focus {
+  outline: none;
+  border-color: var(--qib-blue);
+  box-shadow: 0 0 0 3px rgba(0, 91, 154, 0.12);
+}
+
+/* Responsive Grid Helpers */
+.hide-mobile {
+  display: flex;
+}
+.show-mobile {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .hide-mobile {
+    display: none !important;
+  }
+  .show-mobile {
+    display: flex !important;
+  }
+}
