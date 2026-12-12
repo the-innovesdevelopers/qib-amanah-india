@@ -57,7 +57,7 @@ const AboutUs: FC = () => {
           <div>
             <div style={{ borderRadius: '18px', overflow: 'hidden', boxShadow: 'var(--shadow-lg)', border: '1px solid var(--border)' }}>
               <img
-                src="/images/qib-ethical-family-finance.jpg"
+                src={`${import.meta.env.BASE_URL}images/qib-ethical-family-finance.jpg`}
                 alt="Qatar NRI professional and Indian family reviewing interest-free digital finance plan"
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
@@ -171,7 +171,7 @@ const AboutUs: FC = () => {
 
           <div style={{ borderRadius: '18px', overflow: 'hidden', boxShadow: 'var(--shadow-lg)', border: '1px solid var(--border)' }}>
             <img
-              src="/images/qib-doha-india-corridor.jpg"
+              src={`${import.meta.env.BASE_URL}images/qib-doha-india-corridor.jpg`}
               alt="Doha Qatar and Indian financial skyline connected by golden ethical finance bridge"
               style={{ width: '100%', height: 'auto', display: 'block' }}
             />

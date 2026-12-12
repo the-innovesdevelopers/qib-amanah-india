@@ -127,7 +127,7 @@ function Footer() {
 function App() {
   return (
     <AuthProvider>
-      <Router>
+      <Router basename={import.meta.env.BASE_URL}>
         <div className="App">
           <Navbar />
           <main>

@@ -10,7 +10,7 @@ const CorporateStoriesSection: FC = () => {
     {
       title: t('nav_about'),
       eyebrow: 'HISTORY OF CREATION (2021–2026)',
-      image: '/images/qib-ethical-family-finance.jpg',
+      image: `${import.meta.env.BASE_URL}images/qib-ethical-family-finance.jpg`,
       alt: 'NRI family reviewing interest-free digital financing plan',
       desc: 'Discover how the Doha remittance challenge inspired India’s first Qatar-backed 0% Riba Lending Service Provider (LSP).',
       to: '/about'
@@ -18,7 +18,7 @@ const CorporateStoriesSection: FC = () => {
     {
       title: t('nav_who_we_are'),
       eyebrow: '4-PILLAR INSTITUTIONAL BRIDGE',
-      image: '/images/qib-doha-india-corridor.jpg',
+      image: `${import.meta.env.BASE_URL}images/qib-doha-india-corridor.jpg`,
       alt: 'Doha Qatar and Indian skyline connected by golden ethical corridor',
       desc: 'Learn how our Doha origination desk, Sharia Board, RBI Regulated Entities, and 7-language teams work together.',
       to: '/who-we-are'
@@ -26,7 +26,7 @@ const CorporateStoriesSection: FC = () => {
     {
       title: t('nav_contact'),
       eyebrow: 'DOHA & INDIA ADVISORY DESKS',
-      image: '/images/qib-india-hubs-support.jpg',
+      image: `${import.meta.env.BASE_URL}images/qib-india-hubs-support.jpg`,
       alt: 'QIB Amanah India executive advisory lounge and customer support desk',
       desc: 'Reach our India toll-free helpline, Doha NRI liaison desk, RBI Grievance Officer, or book a vernacular callback.',
       to: '/contact'

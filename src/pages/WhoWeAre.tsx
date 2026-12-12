@@ -46,7 +46,7 @@ const WhoWeAre: FC = () => {
         <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))', gap: '2.5rem', alignItems: 'center' }}>
           <div style={{ borderRadius: '18px', overflow: 'hidden', boxShadow: 'var(--shadow-lg)', border: '1px solid var(--border)' }}>
             <img
-              src="/images/qib-doha-india-corridor.jpg"
+              src={`${import.meta.env.BASE_URL}images/qib-doha-india-corridor.jpg`}
               alt="Qatar to India ethical finance bridge connecting Doha and Indian metros"
               style={{ width: '100%', height: 'auto', display: 'block' }}
             />
@@ -130,7 +130,7 @@ const WhoWeAre: FC = () => {
 
           <div style={{ borderRadius: '18px', overflow: 'hidden', boxShadow: 'var(--shadow-lg)', border: '1px solid var(--border)' }}>
             <img
-              src="/images/qib-india-hubs-support.jpg"
+              src={`${import.meta.env.BASE_URL}images/qib-india-hubs-support.jpg`}
               alt="QIB Amanah India executive advisory lounge and customer support center"
               style={{ width: '100%', height: 'auto', display: 'block' }}
             />

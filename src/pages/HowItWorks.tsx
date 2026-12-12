@@ -174,7 +174,7 @@ const HowItWorks: FC = () => {
 
           <div style={{ borderRadius: '18px', overflow: 'hidden', boxShadow: 'var(--shadow-lg)', border: '1px solid var(--border)' }}>
             <img
-              src="/images/qib-doha-india-corridor.jpg"
+              src={`${import.meta.env.BASE_URL}images/qib-doha-india-corridor.jpg`}
               alt="Qatar to India zero-interest LSP visual corridor"
               style={{ width: '100%', height: 'auto', display: 'block' }}
             />
@@ -294,7 +294,7 @@ const HowItWorks: FC = () => {
               </div>
               <div style={{ display: 'flex', gap: '0.65rem', flexWrap: 'wrap' }}>
                 <a
-                  href="/docs/QIB-Amanah-India-Terms-and-Conditions.pdf"
+                  href={`${import.meta.env.BASE_URL}docs/QIB-Amanah-India-Terms-and-Conditions.pdf`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-outline"
@@ -303,7 +303,7 @@ const HowItWorks: FC = () => {
                   Open PDF in New Tab
                 </a>
                 <a
-                  href="/docs/QIB-Amanah-India-Terms-and-Conditions.pdf"
+                  href={`${import.meta.env.BASE_URL}docs/QIB-Amanah-India-Terms-and-Conditions.pdf`}
                   download="QIB-Amanah-India-Terms-and-Conditions.pdf"
                   className="btn-primary"
                   style={{ padding: '0.5rem 0.95rem', fontSize: '0.82rem' }}
@@ -316,7 +316,7 @@ const HowItWorks: FC = () => {
             <div style={{ border: '1px solid var(--border)', borderRadius: '12px', overflow: 'hidden', background: '#1E293B' }}>
               <iframe
                 title="QIB Amanah India Terms and Conditions PDF"
-                src="/docs/QIB-Amanah-India-Terms-and-Conditions.pdf"
+                src={`${import.meta.env.BASE_URL}docs/QIB-Amanah-India-Terms-and-Conditions.pdf`}
                 style={{ width: '100%', height: '540px', border: 'none', display: 'block' }}
               />
             </div>
